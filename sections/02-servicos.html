@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seção 2 — Serviços & Status | Ecolav Uniformes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* ===== RESET & GLOBAL ===== */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --purple: #6B21A8;
+            --purple-dark: #581C87;
+            --teal: #5EEAD4;
+            --teal-dark: #14B8A6;
+            --white: #FFFFFF;
+            --gray-50: #F8FAFC;
+            --gray-100: #F1F5F9;
+            --gray-800: #1E293B;
+            --gray-900: #0F172A;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #334155;
+            background: var(--white);
+            line-height: 1.6;
+        }
+        
+        /* Container utilities */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+        .section-badge {
+            display: inline-block;
+            background: rgba(107,33,168,0.1);
+            color: var(--purple);
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 8px 16px;
+            border-radius: 100px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 16px;
+        }
+        .section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--gray-900);
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+
+        /* ===== STATS BAR ===== */
+        .stats {
+            background: var(--white);
+            padding: 60px 0;
+            border-bottom: 1px solid var(--gray-100);
+            position: relative;
+            z-index: 10;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+        .stat-item {
+            position: relative;
+        }
+        .stat-item:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: -15px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 1px;
+            height: 60px;
+            background: var(--gray-100);
+        }
+        .stat-icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+            display: inline-block;
+            background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .stat-number {
+            font-family: 'Outfit', sans-serif;
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--purple);
+            line-height: 1;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+        }
+        .stat-number span { font-size: 2rem; }
+        .stat-label {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #64748B;
+        }
+
+        /* ===== SERVICES SECTION ===== */
+        .services {
+            padding: 100px 0;
+            background: var(--gray-50);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .services-accent {
+            position: absolute;
+            top: -200px;
+            left: -200px;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(107,33,168,0.03), transparent 70%);
+            border-radius: 50%;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            border: 1px solid rgba(0,0,0,0.02);
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--teal), var(--purple));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(107,33,168,0.08);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon-wrap {
+            width: 70px;
+            height: 70px;
+            background: rgba(94, 234, 212, 0.15);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin-bottom: 24px;
+            color: var(--teal-dark);
+            transition: 0.3s;
+        }
+
+        .service-card:hover .service-icon-wrap {
+            background: var(--purple);
+            color: var(--teal);
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .service-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: 12px;
+        }
+
+        .service-desc {
+            font-size: 1rem;
+            color: #64748B;
+            margin-bottom: 24px;
+        }
+
+        .service-features {
+            list-style: none;
+            margin-bottom: 24px;
+        }
+
+        .service-features li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.9rem;
+            color: #475569;
+            margin-bottom: 8px;
+        }
+
+        .service-features li::before {
+            content: '✓';
+            color: var(--teal-dark);
+            font-weight: bold;
+        }
+
+        .service-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--purple);
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .service-link:hover {
+            color: var(--purple-dark);
+            gap: 12px;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+            .stat-item:nth-child(2)::after { display: none; }
+            .stat-item:nth-child(1)::after, .stat-item:nth-child(3)::after { display: none; } /* Simplified for mobile */
+        }
+        
+        @media (max-width: 768px) {
+            .section-title { font-size: 2rem; }
+            .services { padding: 60px 0; }
+            .stats { padding: 40px 0; }
+        }
+
+        @media (max-width: 480px) {
+            .stats-grid { grid-template-columns: 1fr; gap: 30px; }
+            .stat-item::after { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- STATS -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">👔</div>
+                    <div class="stat-number" data-target="11">0 <span>Anos</span></div>
+                    <div class="stat-label">de Experiência</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🏢</div>
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Filiais na Região</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🤝</div>
+                    <div class="stat-number" data-target="500">0 <span>+</span></div>
+                    <div class="stat-label">Clientes Atendidos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🚚</div>
+                    <div class="stat-number" data-target="5">0 <span>Dias</span></div>
+                    <div class="stat-label">Prazo de Entrega</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="servicos">
+        <div class="services-accent"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Nossas Soluções</span>
+                <h2 class="section-title">Higienização B2B<br>Especializada</h2>
+                <p style="color: #64748B; max-width: 600px; margin: 0 auto;">Processos industriais que garantem remoção de sujeiras pesadas preservando a integridade dos tecidos da sua empresa.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Serviço 1 -->
+                <div class="service-card">
+                    <div class="service-icon-wrap">🏭</div>
+                    <h3 class="service-title">Uniformes Operacionais</h3>
+                    <p class="service-desc">Limpeza profunda para uniformes industriais, comerciais e operacionais.</p>
+                    <ul class="service-features">
+                        <li>Remoção de graxas e óleos</li>
+                        <li>Tratamento antiodor</li>
+                        <li>Passadoria industrial</li>
+                    </ul>
+                    <a href="#contato" class="service-link">Solicitar Cotação →</a>
+                </div>
+
+                <!-- Serviço 2 -->
+                <div class="service-card">
+                    <div class="service-icon-wrap">🦺</div>
+                    <h3 class="service-title">Equipamentos de Proteção (EPIs)</h3>
+                    <p class="service-desc">Higienização técnica que mantém a propriedade protetora do equipamento.</p>
+                    <ul class="service-features">
+                        <li>Botas, luvas, aventais</li>
+                        <li>Descontaminação térmica</li>
+                        <li>Aumento da vida útil do EPI</li>
+                    </ul>
+                    <a href="#contato" class="service-link">Solicitar Cotação →</a>
+                </div>
+
+                <!-- Serviço 3 -->
+                <div class="service-card">
+                    <div class="service-icon-wrap">💆‍♀️</div>
+                    <h3 class="service-title">Toalhas e Roupões</h3>
+                    <p class="service-desc">Maciez e brancura impecável para redes hoteleiras, salões e clínicas.</p>
+                    <ul class="service-features">
+                        <li>Alvejamento seguro</li>
+                        <li>Amaciamento premium</li>
+                        <li>Embalagem selada (opcional)</li>
+                    </ul>
+                    <a href="#contato" class="service-link">Solicitar Cotação →</a>
+                </div>
+
+                <!-- Serviço 4 -->
+                <div class="service-card">
+                    <div class="service-icon-wrap">🎭</div>
+                    <h3 class="service-title">Figurino e Eventos</h3>
+                    <p class="service-desc">Cuidado artesanal com tecidos delicados para produções e eventos.</p>
+                    <ul class="service-features">
+                        <li>Higienização a seco/úmido</li>
+                        <li>Agilidade para turnês</li>
+                        <li>Limpeza de enxoval</li>
+                    </ul>
+                    <a href="#contato" class="service-link">Solicitar Cotação →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Counter Animation
+        const counters = document.querySelectorAll('.stat-number');
+        let animated = false;
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !animated) {
+                    animated = true;
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.dataset.target);
+                        const duration = 2000;
+                        const startTime = performance.now();
+                        const suffix = counter.querySelector('span') ? counter.querySelector('span').outerHTML : '';
+
+                        function update(currentTime) {
+                            const elapsed = currentTime - startTime;
+                            const progress = Math.min(elapsed / duration, 1);
+                            
+                            // Ease out cubic
+                            const eased = 1 - Math.pow(1 - progress, 3);
+                            counter.innerHTML = Math.round(eased * target) + ' ' + suffix;
+
+                            if (progress < 1) {
+                                requestAnimationFrame(update);
+                            } else {
+                                counter.innerHTML = target + ' ' + suffix;
+                            }
+                        }
+
+                        requestAnimationFrame(update);
+                    });
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const statsSection = document.querySelector('.stats');
+        if (statsSection) observer.observe(statsSection);
+    </script>
+</body>
+</html>

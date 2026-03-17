@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seção 3 — Vantagens | Ecolav Uniformes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* ===== RESET & GLOBAL ===== */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --purple: #6B21A8;
+            --purple-dark: #581C87;
+            --teal: #5EEAD4;
+            --teal-dark: #14B8A6;
+            --white: #FFFFFF;
+            --gray-900: #0F172A;
+        }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .section-header { text-align: center; margin-bottom: 64px; }
+        .section-badge { display: inline-block; background: rgba(94,234,212,0.15); color: var(--teal); border: 1px solid rgba(94,234,212,0.3); font-size: 0.85rem; font-weight: 700; padding: 8px 16px; border-radius: 100px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; }
+        .section-title { font-family: 'Outfit', sans-serif; font-size: 2.5rem; font-weight: 800; color: var(--white); line-height: 1.2; margin-bottom: 16px; }
+        
+        /* ===== ADVANTAGES ===== */
+        .advantages {
+            background-color: var(--gray-900);
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(107,33,168,0.2) 0%, transparent 50%),
+                radial-gradient(circle at 85% 30%, rgba(94,234,212,0.1) 0%, transparent 50%);
+            padding: 100px 0;
+            color: var(--white);
+            position: relative;
+        }
+
+        .adv-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .adv-card {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.05);
+            backdrop-filter: blur(10px);
+            padding: 32px;
+            border-radius: 24px;
+            display: flex;
+            gap: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .adv-card:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(94,234,212,0.3);
+            transform: translateY(-5px);
+        }
+
+        .adv-icon {
+            width: 56px; height: 56px;
+            background: linear-gradient(135deg, rgba(107,33,168,0.2), rgba(94,234,212,0.2));
+            color: var(--teal);
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 16px;
+            flex-shrink: 0;
+        }
+
+        .adv-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 8px;
+        }
+
+        .adv-desc {
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.6);
+            line-height: 1.6;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .section-title { font-size: 2rem; }
+            .adv-card { flex-direction: column; gap: 16px; padding: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ADVANTAGES -->
+    <section class="advantages" id="vantagens">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Por que Ecolav?</span>
+                <h2 class="section-title">O parceiro certo<br>para o seu negócio</h2>
+                <p style="color: rgba(255,255,255,0.6); max-width: 600px; margin: 0 auto;">Cuidamos de toda a gestão de limpeza e logística do seu enxoval para que você foque apenas no seu negócio principal.</p>
+            </div>
+
+            <div class="adv-grid">
+                <!-- Vantagem 1 -->
+                <div class="adv-card">
+                    <div class="adv-icon">🚚</div>
+                    <div>
+                        <h3 class="adv-title">Logística Integrada</h3>
+                        <p class="adv-desc">Sistema de coleta e entrega programada direto na sua empresa, garantindo abastecimento contínuo sem dores de cabeça.</p>
+                    </div>
+                </div>
+
+                <!-- Vantagem 2 -->
+                <div class="adv-card">
+                    <div class="adv-icon">⏱️</div>
+                    <div>
+                        <h3 class="adv-title">Prazo Rigoroso</h3>
+                        <p class="adv-desc">Entrega garantida em até 5 dias úteis, ideal para o dinamismo que empresas e indústrias precisam no dia a dia.</p>
+                    </div>
+                </div>
+
+                <!-- Vantagem 3 -->
+                <div class="adv-card">
+                    <div class="adv-icon">🌿</div>
+                    <div>
+                        <h3 class="adv-title">Compromisso Sustentável</h3>
+                        <p class="adv-desc">Processos alinhados à política dos 3Rs, produtos biodegradáveis e uso consciente de água e energia elétrica.</p>
+                    </div>
+                </div>
+
+                <!-- Vantagem 4 -->
+                <div class="adv-card">
+                    <div class="adv-icon">⭐</div>
+                    <div>
+                        <h3 class="adv-title">11 Anos de Mercado</h3>
+                        <p class="adv-desc">Mais de uma década de experiência no setor B2B, entendendo necessidades específicas e atendendo com excelência.</p>
+                    </div>
+                </div>
+
+                <!-- Vantagem 5 -->
+                <div class="adv-card">
+                    <div class="adv-icon">🛡️</div>
+                    <div>
+                        <h3 class="adv-title">Técnica Especializada</h3>
+                        <p class="adv-desc">Químicos industriais sob medida que removem sujeiras pesadas preservando a vida útil de tecidos e equipamentos.</p>
+                    </div>
+                </div>
+
+                <!-- Vantagem 6 -->
+                <div class="adv-card">
+                    <div class="adv-icon">🔒</div>
+                    <div>
+                        <h3 class="adv-title">Rastreabilidade e Cuidado</h3>
+                        <p class="adv-desc">Controle de peças lote a lote, garantindo que o seu inventário de roupas e EPIs retorne de forma segura e integral.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

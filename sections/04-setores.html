@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seção 4 — Setores | Ecolav Uniformes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* ===== RESET & GLOBAL ===== */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --purple: #6B21A8;
+            --purple-dark: #581C87;
+            --teal: #5EEAD4;
+            --teal-dark: #14B8A6;
+            --white: #FFFFFF;
+            --gray-900: #0F172A;
+            --gray-50: #F8FAFC;
+        }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; background: var(--gray-50); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .section-header { text-align: center; margin-bottom: 64px; }
+        .section-badge { display: inline-block; background: rgba(107,33,168,0.1); color: var(--purple); font-size: 0.85rem; font-weight: 700; padding: 8px 16px; border-radius: 100px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; }
+        .section-title { font-family: 'Outfit', sans-serif; font-size: 2.5rem; font-weight: 800; color: var(--gray-900); line-height: 1.2; margin-bottom: 16px; }
+
+        /* ===== SECTORS ===== */
+        .sectors { padding: 100px 0; }
+        
+        .sectors-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .sector-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .sector-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(135deg, rgba(94,234,212,0.1) 0%, transparent 100%);
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        .sector-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(107,33,168,0.07);
+            border-color: rgba(94,234,212,0.5);
+        }
+
+        .sector-card:hover::before { opacity: 1; }
+
+        .sector-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .sector-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .sector-desc {
+            font-size: 0.95rem;
+            color: #64748B;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (max-width: 992px) {
+            .sectors-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 600px) {
+            .section-title { font-size: 2rem; }
+            .sectors-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SECTORS -->
+    <section class="sectors" id="setores">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Atendimento Certo</span>
+                <h2 class="section-title">Setores que Atendemos</h2>
+                <p style="color: #64748B; max-width: 600px; margin: 0 auto;">Oferecemos soluções específicas de higienização profissional adaptadas às exigências e regulamentações do seu mercado.</p>
+            </div>
+
+            <div class="sectors-grid">
+                <div class="sector-card">
+                    <div class="sector-icon">🏭</div>
+                    <h3 class="sector-title">Indústrias</h3>
+                    <p class="sector-desc">Remoção de sujidades pesadas, graxas e óleos de uniformes e equipamentos de proteção (EPIs).</p>
+                </div>
+
+                <div class="sector-card">
+                    <div class="sector-icon">💇‍♀️</div>
+                    <h3 class="sector-title">Salões de Beleza</h3>
+                    <p class="sector-desc">Toalhas sempre macias, brancas e higienizadas para salões, barbearias e spas.</p>
+                </div>
+
+                <div class="sector-card">
+                    <div class="sector-icon">🩺</div>
+                    <h3 class="sector-title">Clínicas de Estética</h3>
+                    <p class="sector-desc">Rouparia de cama, toalhas e lençóis limpos, passados e esterilizados para garantir segurança.</p>
+                </div>
+
+                <div class="sector-card">
+                    <div class="sector-icon">🍽️</div>
+                    <h3 class="sector-title">Restaurantes e Bares</h3>
+                    <p class="sector-desc">Uniformes de cozinha, aventais e toalhas de mesa higienizados contra manchas de gordura e molhos.</p>
+                </div>
+
+                <div class="sector-card">
+                    <div class="sector-icon">🎪</div>
+                    <h3 class="sector-title">Eventos e Feiras</h3>
+                    <p class="sector-desc">Limpeza e passadoria especial para uniformes de equipes promocionais, figurinos e toalhas de buffet.</p>
+                </div>
+
+                <div class="sector-card">
+                    <div class="sector-icon">🏨</div>
+                    <h3 class="sector-title">Redes de Hospedagem</h3>
+                    <p class="sector-desc">Cuidado com lençóis, roupões e toalhas de banho para hotéis, pousadas e motéis.</p>
+                </div>
+            </div>
+            
+            <p style="text-align: center; margin-top: 40px; color: #64748B; font-size: 0.9rem;">* Nota: Não atendemos a área hospitalar com risco de contaminação pesada, nem redes de postos de combustíveis.</p>
+        </div>
+    </section>
+
+</body>
+</html>

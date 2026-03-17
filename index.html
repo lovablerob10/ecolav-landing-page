@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecolav Uniformes | Higienização de Uniformes e EPIs em Campinas</title>
+    <meta name="description" content="Serviço profissional de higienização de uniformes, EPIs e toalhas para empresas em Campinas. Coleta e entrega programada. 11 anos de experiência. Solicite uma cotação!">
+    <meta name="keywords" content="higienização de uniformes, lavagem de EPIs, lavanderia industrial, lavanderia para empresas, Campinas">
+    <meta property="og:title" content="Ecolav Uniformes | Higienização Profissional para Empresas">
+    <meta property="og:description" content="Uniformes impecáveis para sua empresa. Coleta e entrega programada em Campinas e região.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <nav class="header__nav">
+            <div class="container header__nav-inner">
+                <a href="#" class="header__logo">
+                    <span class="logo-eco">eco</span><span class="logo-lav">lav</span>
+                    <span class="logo-sub">uniformes</span>
+                </a>
+                <ul class="header__menu" id="navMenu">
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#vantagens">Vantagens</a></li>
+                    <li><a href="#setores">Setores</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato" class="btn btn--cta-nav">Solicitar Cotação</a></li>
+                </ul>
+                <button class="header__hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== HERO CAROUSEL ========== -->
+    <section class="hero" id="hero">
+        <div class="hero__carousel" id="heroCarousel">
+            <div class="hero__slide active" style="background-image: url('images/hero-uniformes.png')">
+                <div class="hero__overlay"></div>
+                <div class="container" style="width: 100%;">
+                    <div class="hero__content">
+                        <span class="hero__badge">Higienização Profissional</span>
+                        <h1>Uniformes impecáveis<br>para sua empresa</h1>
+                        <p>A primeira impressão começa pelo uniforme. Entregamos seus uniformes limpos, passados e prontos para vestir.</p>
+                        <a href="#contato" class="btn btn--primary btn--lg">Solicite uma Cotação</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__slide" style="background-image: url('images/hero-epis.png')">
+                <div class="hero__overlay"></div>
+                <div class="container" style="width: 100%;">
+                    <div class="hero__content">
+                        <span class="hero__badge">Segurança em Primeiro Lugar</span>
+                        <h1>Segurança começa<br>na higienização</h1>
+                        <p>Higienização certificada de EPIs: botas, luvas, aventais e muito mais. Proteja sua equipe com limpeza profissional.</p>
+                        <a href="#contato" class="btn btn--primary btn--lg">Solicite uma Cotação</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__slide" style="background-image: url('images/hero-toalhas.png')">
+                <div class="hero__overlay"></div>
+                <div class="container" style="width: 100%;">
+                    <div class="hero__content">
+                        <span class="hero__badge">Salões, Clínicas & Hotéis</span>
+                        <h1>Toalhas sempre limpas<br>para seu negócio</h1>
+                        <p>Higienização profissional de toalhas, roupões e enxoval para salões de beleza, clínicas e hotéis.</p>
+                        <a href="#contato" class="btn btn--primary btn--lg">Solicite uma Cotação</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero__controls">
+            <button class="hero__arrow hero__arrow--prev" id="heroPrev" aria-label="Slide anterior">❮</button>
+            <div class="hero__dots" id="heroDots"></div>
+            <button class="hero__arrow hero__arrow--next" id="heroNext" aria-label="Próximo slide">❯</button>
+        </div>
+    </section>
+
+    <!-- ========== STATS BAR ========== -->
+    <section class="stats">
+        <div class="container stats__grid">
+            <div class="stats__item">
+                <span class="stats__number" data-target="11">0</span>
+                <span class="stats__label">Anos de Experiência</span>
+            </div>
+            <div class="stats__item">
+                <span class="stats__number" data-target="5">0</span>
+                <span class="stats__label">Unidades</span>
+            </div>
+            <div class="stats__item">
+                <span class="stats__number" data-target="500">0</span>
+                <span class="stats__label">Clientes Atendidos</span>
+            </div>
+            <div class="stats__item">
+                <span class="stats__number" data-target="5">0</span>
+                <span class="stats__label">Dias para Entrega</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVIÇOS ========== -->
+    <section class="servicos-v2" id="servicos">
+        <div class="container">
+            <header class="servicos-v2__header">
+                <span class="section__badge">A Excelência em Cada Fibra</span>
+                <h2 class="section__title">Nossos Serviços</h2>
+                <p class="section__subtitle">Proporcionamos cuidado impecável, onde cada peça é tratada com o rigor e a qualidade que sua empresa merece.</p>
+            </header>
+            <div class="servicos-v2__grid">
+                <!-- Uniformes -->
+                <article class="sv2-card">
+                    <div class="sv2-card__image">
+                        <img src="images/servico-uniformes.png" alt="Higienização de Uniformes" loading="lazy">
+                        <div class="sv2-card__image-overlay"></div>
+                    </div>
+                    <div class="sv2-card__body">
+                        <h3>Higienização de Uniformes</h3>
+                        <p>Lavagem, passadoria de precisão e embalagem individualizada. O cuidado da alta qualidade aplicado à vestimenta operacional da sua empresa.</p>
+                        <a href="#contato" class="sv2-card__cta">Solicitar cotação</a>
+                    </div>
+                </article>
+                <!-- EPIs -->
+                <article class="sv2-card">
+                    <div class="sv2-card__image">
+                        <img src="images/servico-epis.png" alt="Higienização de EPIs" loading="lazy">
+                        <div class="sv2-card__image-overlay"></div>
+                    </div>
+                    <div class="sv2-card__body">
+                        <h3>Higienização de EPIs</h3>
+                        <p>Protocolos rigorosos aplicados à segurança industrial. Botas, luvas, aventais e mais — preservando a integridade técnica do seu equipamento.</p>
+                        <a href="#contato" class="sv2-card__cta">Solicitar cotação</a>
+                    </div>
+                </article>
+                <!-- Toalhas -->
+                <article class="sv2-card">
+                    <div class="sv2-card__image">
+                        <img src="images/servico-toalhas.png" alt="Toalhas e Roupões" loading="lazy">
+                        <div class="sv2-card__image-overlay"></div>
+                    </div>
+                    <div class="sv2-card__body">
+                        <h3>Toalhas e Roupões</h3>
+                        <p>Higienização que restaura a maciez e o brilho original. Ideal para hotéis, spas, salões de beleza e clínicas de estética.</p>
+                        <a href="#contato" class="sv2-card__cta">Solicitar cotação</a>
+                    </div>
+                </article>
+                <!-- Figurino -->
+                <article class="sv2-card">
+                    <div class="sv2-card__image">
+                        <img src="images/servico-figurino.png" alt="Figurino e Enxoval" loading="lazy">
+                        <div class="sv2-card__image-overlay"></div>
+                    </div>
+                    <div class="sv2-card__body">
+                        <h3>Figurino e Enxoval</h3>
+                        <p>Logística especializada para eventos corporativos. Tratamento cuidadoso para figurinos de gala e enxovais de feiras e convenções.</p>
+                        <a href="#contato" class="sv2-card__cta">Solicitar cotação</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== VANTAGENS (Timeline Journey) ========== -->
+    <section class="journey" id="vantagens">
+        <div class="container">
+            <header class="journey__header">
+                <span class="journey__badge">Jornada de Parceria</span>
+                <h2 class="journey__title">Nossos Diferenciais Estratégicos</h2>
+                <p class="journey__subtitle">Um caminho estruturado para elevar o padrão da sua gestão de uniformes, garantindo conformidade, agilidade e sustentabilidade.</p>
+            </header>
+
+            <div class="journey__timeline">
+                <div class="journey__line"></div>
+
+                <!-- Step 1 -->
+                <div class="journey__step journey__step--left">
+                    <div class="journey__card-wrap">
+                        <div class="journey__card">
+                            <h3 style="color: #A855F7;">11 Anos de Experiência</h3>
+                            <p>Nossa história é construída sobre a confiança de grandes parceiros desde 2013, aperfeiçoando processos para cuidar da imagem de empresas em Campinas e região.</p>
+                        </div>
+                    </div>
+                    <div class="journey__marker" style="--marker-color: rgba(168,85,247,0.5); --marker-glow: rgba(168,85,247,0.2);">
+                        <span class="material-symbols-outlined" style="color: #A855F7;">history</span>
+                        <span class="journey__label" style="color: rgba(168,85,247,0.6);">Início</span>
+                    </div>
+                    <div class="journey__number">01</div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="journey__step journey__step--right">
+                    <div class="journey__number">02</div>
+                    <div class="journey__marker" style="--marker-color: rgba(249,115,22,0.5); --marker-glow: rgba(249,115,22,0.2);">
+                        <span class="material-symbols-outlined" style="color: #F97316;">local_shipping</span>
+                    </div>
+                    <div class="journey__card-wrap">
+                        <div class="journey__card">
+                            <h3 style="color: #F97316;">Coleta Programada</h3>
+                            <p>Logística inteligente com delivery programado, integrando-nos ao fluxo da sua operação com pontualidade para que sua equipe foque no core business.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="journey__step journey__step--left">
+                    <div class="journey__card-wrap">
+                        <div class="journey__card">
+                            <h3 style="color: #10B981;">Processo Sustentável</h3>
+                            <p>Aplicação rigorosa da filosofia dos 3Rs em cada etapa. Utilizamos produtos biodegradáveis e sistemas de reuso, alinhando sua empresa aos valores de ESG.</p>
+                        </div>
+                    </div>
+                    <div class="journey__marker" style="--marker-color: rgba(16,185,129,0.5); --marker-glow: rgba(16,185,129,0.2);">
+                        <span class="material-symbols-outlined" style="color: #10B981;">eco</span>
+                    </div>
+                    <div class="journey__number">03</div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="journey__step journey__step--right">
+                    <div class="journey__number">04</div>
+                    <div class="journey__marker" style="--marker-color: rgba(234,179,8,0.5); --marker-glow: rgba(234,179,8,0.2);">
+                        <span class="material-symbols-outlined" style="color: #EAB308;">speed</span>
+                    </div>
+                    <div class="journey__card-wrap">
+                        <div class="journey__card">
+                            <h3 style="color: #EAB308;">Agilidade em 5 Dias</h3>
+                            <p>Entendemos a dinâmica industrial. Garantimos a devolução em até 5 dias, otimizando o giro de estoque de uniformes e eliminando gargalos operacionais.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="journey__step journey__step--left">
+                    <div class="journey__card-wrap">
+                        <div class="journey__card">
+                            <h3 style="color: #3B82F6;">Sigilo e Rastreabilidade</h3>
+                            <p>Tratamos cada peça como um ativo crítico. Ordens de serviço detalhadas oferecem controle total e transparência absoluta do inventário.</p>
+                        </div>
+                    </div>
+                    <div class="journey__marker" style="--marker-color: rgba(59,130,246,0.5); --marker-glow: rgba(59,130,246,0.2);">
+                        <span class="material-symbols-outlined" style="color: #3B82F6;">encrypted</span>
+                    </div>
+                    <div class="journey__number">05</div>
+                </div>
+
+                <!-- Step 6 -->
+                <div class="journey__step journey__step--right">
+                    <div class="journey__number">06</div>
+                    <div class="journey__marker" style="--marker-color: rgba(6,182,212,0.5); --marker-glow: rgba(6,182,212,0.2);">
+                        <span class="material-symbols-outlined" style="color: #06B6D4;">workspace_premium</span>
+                        <span class="journey__label journey__label--bottom" style="color: rgba(6,182,212,0.6);">Excelência</span>
+                    </div>
+                    <div class="journey__card-wrap">
+                        <div class="journey__card">
+                            <h3 style="color: #06B6D4;">Qualidade Premium</h3>
+                            <p>Tecnologia têxtil de ponta para uniformes que duram mais, protegendo seu investimento e garantindo uma apresentação institucional impecável.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SETORES (Editorial Blocks) ========== -->
+    <div id="setores">
+
+        <!-- Setor Header -->
+        <section class="setores-hero">
+            <div class="container setores-hero__inner">
+                <span class="setores-hero__badge"><span class="setores-hero__pulse"></span>Setores de Atuação</span>
+                <h2 class="setores-hero__title">Especialização que <span class="setores-hero__accent">Transforma</span></h2>
+                <p class="setores-hero__subtitle">Excelência operacional para os segmentos mais exigentes do mercado corporativo.</p>
+            </div>
+        </section>
+
+        <!-- 01 - Indústria -->
+        <section class="editorial-block">
+            <img src="images/setor-industria.png" alt="Setor Industrial" class="editorial-block__bg" loading="lazy">
+            <span class="material-symbols-outlined editorial-block__watermark">factory</span>
+            <div class="container editorial-block__inner">
+                <div class="editorial-block__card">
+                    <div class="editorial-block__tag" style="--tag-color: var(--purple);">
+                        <span class="editorial-block__tag-line"></span>
+                        <span>01 / Industrial</span>
+                    </div>
+                    <h3>Setor Industrial</h3>
+                    <p>Gestão completa de enxoval operacional, jalecos técnicos e vestimentas de proteção para ambientes fabris de alta exigência. Garantimos a integridade dos tecidos sob condições severas.</p>
+                    <a href="#contato" class="editorial-block__link">Explorar Solução Industrial <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 - Beleza -->
+        <section class="editorial-block">
+            <img src="images/setor-beleza.png" alt="Salões de Beleza" class="editorial-block__bg" loading="lazy">
+            <span class="material-symbols-outlined editorial-block__watermark">content_cut</span>
+            <div class="container editorial-block__inner editorial-block__inner--right">
+                <div class="editorial-block__card">
+                    <div class="editorial-block__tag" style="--tag-color: var(--teal);">
+                        <span class="editorial-block__tag-line"></span>
+                        <span>02 / Wellness</span>
+                    </div>
+                    <h3>Beleza & Estilo</h3>
+                    <p>Higienização premium de toalhas e capas com foco em maciez e assepsia total. Transformamos o enxoval em um elemento de luxo e conforto para a experiência do seu cliente.</p>
+                    <a href="#contato" class="editorial-block__link">Protocolo Beauty Care <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 - Saúde -->
+        <section class="editorial-block">
+            <img src="images/setor-saude.png" alt="Clínicas e Saúde" class="editorial-block__bg" loading="lazy">
+            <span class="material-symbols-outlined editorial-block__watermark">medical_services</span>
+            <div class="container editorial-block__inner">
+                <div class="editorial-block__card">
+                    <div class="editorial-block__tag" style="--tag-color: var(--purple);">
+                        <span class="editorial-block__tag-line"></span>
+                        <span>03 / Healthcare</span>
+                    </div>
+                    <h3>Saúde & Estética</h3>
+                    <p>Processos rigorosos de lavagem para roupões, lençóis e toalhas, mantendo o padrão hospitalar de limpeza. Segurança biológica absoluta em cada fibra tratada.</p>
+                    <a href="#contato" class="editorial-block__link">Ver Padrões de Assepsia <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 - Hospitalidade -->
+        <section class="editorial-block">
+            <img src="images/setor-hospitalidade.png" alt="Restaurantes e Hotéis" class="editorial-block__bg" loading="lazy">
+            <span class="material-symbols-outlined editorial-block__watermark">restaurant</span>
+            <div class="container editorial-block__inner editorial-block__inner--right">
+                <div class="editorial-block__card">
+                    <div class="editorial-block__tag" style="--tag-color: var(--teal);">
+                        <span class="editorial-block__tag-line"></span>
+                        <span>04 / Hospitality</span>
+                    </div>
+                    <h3>Hospitalidade</h3>
+                    <p>Serviço completo para restaurantes e hotéis: toalhas de mesa e uniformes com brancura impecável. A primeira impressão que define a qualidade do seu estabelecimento.</p>
+                    <a href="#contato" class="editorial-block__link">Soluções Gourmet <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05 - Barbearia -->
+        <section class="editorial-block">
+            <img src="images/setor-barbearia.png" alt="Barbearias" class="editorial-block__bg" loading="lazy">
+            <span class="material-symbols-outlined editorial-block__watermark">face</span>
+            <div class="container editorial-block__inner">
+                <div class="editorial-block__card">
+                    <div class="editorial-block__tag" style="--tag-color: var(--purple);">
+                        <span class="editorial-block__tag-line"></span>
+                        <span>05 / Barber Shop</span>
+                    </div>
+                    <h3>Barbearias</h3>
+                    <p>Especialista em toalhas de barba e acabamentos têxteis. Higienização que preserva a textura e garante a assepsia necessária para o cuidado pessoal masculino de alto padrão.</p>
+                    <a href="#contato" class="editorial-block__link">Linha Masculina <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- ========== SOBRE / CTA ========== -->
+    <!-- ========== SOBRE / CTA ========== -->
+    <section class="sobre" id="sobre">
+        <div class="sobre__bg-shape"></div>
+        <div class="container">
+            <div class="sobre__grid">
+                
+                <div class="sobre__image-col" data-aos>
+                    <div class="sobre__image-wrapper">
+                        <img src="images/hero-uniformes.png" alt="Interior da lavanderia Ecolav" loading="lazy" class="sobre__main-img">
+                        <div class="sobre__floating-card">
+                            <span class="material-symbols-outlined star-icon">stars</span>
+                            <div>
+                                <strong>11 Anos</strong>
+                                <span>de Excelência</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sobre__text-col" data-aos>
+                    <span class="section__badge">Conheça a Ecolav</span>
+                    <h2 class="section__title">A aparência da sua empresa<br>começa pelo <span class="highlight-teal">uniforme</span></h2>
+                    <p class="sobre__lead">A <strong>Ecolav</strong> é referência em Campinas no serviço de higienização profissional. Com <strong>5 unidades</strong> operacionais, cuidamos da imagem da sua empresa com a mesma dedicação que você cuida do seu negócio.</p>
+                    <p class="sobre__desc">Utilizamos tecnologia têxtil europeia e os melhores produtos do mercado para garantir não apenas a limpeza, mas a revitalização e durabilidade de cada peça. Nosso compromisso é com a <strong>ética, transparência e melhoria contínua</strong>.</p>
+                    
+                    <ul class="sobre__list">
+                        <li>
+                            <span class="material-symbols-outlined check">check_circle</span>
+                            <span>Processo 100% sustentável com aplicação da filosofia dos 3Rs</span>
+                        </li>
+                        <li>
+                            <span class="material-symbols-outlined check">check_circle</span>
+                            <span>Equipe técnica rigorosamente treinada e especializada</span>
+                        </li>
+                        <li>
+                            <span class="material-symbols-outlined check">check_circle</span>
+                            <span>Atendimento premium e personalizado para cada cliente</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="#contato" class="btn btn--primary btn--lg btn--glow mt-4">Falar com Consultor</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FORMULÁRIO COTAÇÃO ========== -->
+    <section class="contato" id="contato">
+        <div class="container contato__grid">
+            <div class="contato__info" data-aos>
+                <span class="section__badge section__badge--light">Contato</span>
+                <h2 class="section__title section__title--light">Solicite uma<br>cotação personalizada</h2>
+                <p class="section__subtitle section__subtitle--light">Descubra como a Ecolav pode transformar a rotina do seu negócio!</p>
+                <div class="contato__details">
+                    <div class="contato__detail">
+                        <span class="contato__detail-icon">📍</span>
+                        <div>
+                            <strong>Endereço</strong>
+                            <p>Rua Almeida Garret, 11-12<br>Taquaral, Campinas - SP</p>
+                        </div>
+                    </div>
+                    <div class="contato__detail">
+                        <span class="contato__detail-icon">📞</span>
+                        <div>
+                            <strong>Telefone</strong>
+                            <p>(19) 3305-0440</p>
+                        </div>
+                    </div>
+                    <div class="contato__detail">
+                        <span class="contato__detail-icon">🕐</span>
+                        <div>
+                            <strong>Horário</strong>
+                            <p>Seg a Sex: 08h às 18h<br>Sáb: 08h às 13h</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contato__form-wrapper" data-aos>
+                <form class="contato__form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Nome *</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="empresa">Empresa *</label>
+                            <input type="text" id="empresa" name="empresa" placeholder="Nome da empresa" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone *</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(19) 99999-9999" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="servico">Tipo de Serviço</label>
+                        <select id="servico" name="servico">
+                            <option value="">Selecione o serviço desejado</option>
+                            <option value="uniformes">Higienização de Uniformes</option>
+                            <option value="epis">Higienização de EPIs</option>
+                            <option value="toalhas">Toalhas e Roupões</option>
+                            <option value="figurino">Figurino e Enxoval para Eventos</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="3" placeholder="Conte-nos sobre sua necessidade..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--submit btn--lg" id="submitBtn">
+                        <span>Solicitar Cotação</span>
+                    </button>
+                    <p class="form-privacy">🔒 Seus dados estão protegidos conosco.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <a href="#" class="header__logo">
+                    <span class="logo-eco">eco</span><span class="logo-lav">lav</span>
+                    <span class="logo-sub">uniformes</span>
+                </a>
+                <p>Higienização profissional de uniformes, EPIs e toalhas para empresas em Campinas e região.</p>
+            </div>
+            <div class="footer__links">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#vantagens">Vantagens</a></li>
+                    <li><a href="#setores">Setores</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer__contact">
+                <h4>Contato</h4>
+                <p>📞 (19) 3305-0440</p>
+                <p>📧 contato@ecolavcampinas.com.br</p>
+                <p>📍 R. Almeida Garret, 11-12 - Taquaral</p>
+                <p style="margin-top: 8px; font-size: 0.85em; color: rgba(255,255,255,0.6);">CNPJ: 18.064.093/0001-20</p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>© 2026 Ecolav Uniformes. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== WHATSAPP FAB ========== -->
+    <a href="https://wa.me/551933050440?text=Olá! Gostaria de solicitar uma cotação para higienização." class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="#fff"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16.004c0 3.502 1.128 6.744 3.046 9.378L1.054 31.29l6.118-1.958A15.924 15.924 0 0016.004 32C24.826 32 32 24.826 32 16.004S24.826 0 16.004 0zm9.35 22.616c-.394 1.108-1.948 2.03-3.19 2.298-.852.18-1.964.324-5.706-1.226-4.788-1.984-7.862-6.844-8.1-7.162-.228-.318-1.912-2.546-1.912-4.858s1.208-3.448 1.638-3.922c.394-.432 1.04-.648 1.66-.648.2 0 .38.02.54.036.43.018.646.044 .93.72l1.128 2.754c.196.466.328.87.072 1.366-.246.502-.37.816-.728 1.242-.318.368-.668.822-.228 1.254.636 1.098 2.822 4.438 6.064 5.702.86.336 1.53.268 2.092-.162.71-.542 1.556-1.468 2.42-2.382.612-.648 1.38-.73 1.882-.54.508.178 3.228 1.522 3.782 1.8.554.276.922.414 1.058.642.134.228.134 1.336-.26 2.444z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
