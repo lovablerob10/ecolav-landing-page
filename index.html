@@ -14,6 +14,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google tag (gtag.js) - Google Ads Conversion Tracking -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-852794297"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-852794297');
+    </script>
 </head>
 <body>
 
@@ -532,5 +541,43 @@
     </a>
 
     <script src="script.js"></script>
+
+    <!-- Google Ads Conversion Tracking - WhatsApp Clicks -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        // Track WhatsApp FAB clicks
+        var whatsappFab = document.querySelector('.whatsapp-fab');
+        if (whatsappFab) {
+          whatsappFab.addEventListener('click', function() {
+            gtag('event', 'conversion', {
+              'send_to': 'AW-852794297',
+              'event_callback': function() { console.log('Conversion tracked: WhatsApp FAB'); }
+            });
+          });
+        }
+
+        // Track all CTA buttons that lead to #contato
+        var ctaButtons = document.querySelectorAll('a[href="#contato"]');
+        ctaButtons.forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            gtag('event', 'conversion', {
+              'send_to': 'AW-852794297',
+              'event_callback': function() { console.log('Conversion tracked: CTA Contato'); }
+            });
+          });
+        });
+
+        // Track form submissions
+        var contactForm = document.querySelector('.contato__form form');
+        if (contactForm) {
+          contactForm.addEventListener('submit', function() {
+            gtag('event', 'conversion', {
+              'send_to': 'AW-852794297',
+              'event_callback': function() { console.log('Conversion tracked: Form Submit'); }
+            });
+          });
+        }
+      });
+    </script>
 </body>
 </html>
