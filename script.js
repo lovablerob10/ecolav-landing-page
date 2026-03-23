@@ -247,7 +247,7 @@ function initForm() {
         if (mensagem) whatsappMsg += `*Mensagem:* ${mensagem}\n`;
 
         const encodedMsg = encodeURIComponent(whatsappMsg);
-        const whatsappUrl = `https://wa.me/551933050440?text=${encodedMsg}`;
+        const whatsappUrl = `https://wa.me/5519971577506?text=${encodedMsg}`;
 
         // Button animation
         submitBtn.innerHTML = '<span>✅ Enviando...</span>';
