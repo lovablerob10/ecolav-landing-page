@@ -240,6 +240,12 @@ ul { list-style: none; }
     margin-left: 6px;
 }
 
+.header__logo-img {
+    max-height: 44px;
+    width: auto;
+    display: block;
+}
+
 .header__menu {
     display: flex;
     align-items: center;
